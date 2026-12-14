@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>ja</string>
+	<key>CFBundleDisplayName</key>
+	<string>YURA Core</string>
+	<key>CFBundleExecutable</key>
+	<string>YURACore</string>
+	<key>CFBundleIconFile</key>
+	<string>YURACore.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>org.yuracore.desktop</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>YURACore</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.6.0</string>
+	<key>CFBundleVersion</key>
+	<string>16</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>マイクボタンを押したときにだけ、会話欄に入力する音声を取り込みます。</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>音声入力を、このMacで日本語の下書きに変換します。確認と送信は利用者が行います。</string>
+</dict>
+</plist>

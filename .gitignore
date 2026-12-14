@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.env.*
+/.references/
+/build/
+/config/core.json
+/config/persona.json
+*.xcuserdata
+*.xcworkspace

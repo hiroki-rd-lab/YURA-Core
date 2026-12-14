@@ -1,0 +1,22 @@
+{
+  "notes": [
+    {
+      "text": "Example project uses a local Ollama endpoint on port 11436 to keep inference isolated from external services.",
+      "category": "project",
+      "source": "sample-architecture-note",
+      "confidence": 0.95
+    },
+    {
+      "text": "User prefers concise summaries with explicit citations when reviewing saved notes.",
+      "category": "profile",
+      "source": "sample-preferences",
+      "confidence": 0.9
+    },
+    {
+      "text": "Run unit tests inside an isolated network-denied sandbox before tagging a release.",
+      "category": "procedural",
+      "source": "sample-checklist",
+      "confidence": 1.0
+    }
+  ]
+}
